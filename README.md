@@ -21,7 +21,7 @@ Task page: https://www.changeiskey.org/event/2027-semeval/ · Official scorer: h
 ## Repository contents
 | Path | What it is |
 |---|---|
-| `SemEval2027_Task3_Subtask2_TrainingData.ipynb` | The only notebook. All code, with a markdown explanation above every code cell and all outputs saved. |
+| `SemEval2027_Task3_Subtask2.ipynb` | The only notebook. All code, with a markdown explanation above every code cell and all outputs saved. |
 | `semeval2027_t3_st2_data.zip` | Our training/validation data (`train.jsonl` 72,490 rows, `val.jsonl` 8,030 rows, `summary.csv`), built in notebook cells 1–8. |
 | `claude_cache.json` | Every LLM judge reply, keyed by prompt. With this file, the LLM results are reproduced exactly and no API calls are made. |
 | `results/` | Every results table and figure used in the paper (CSV, LaTeX, PDF, PNG) and all Swedish dev predictions. |
