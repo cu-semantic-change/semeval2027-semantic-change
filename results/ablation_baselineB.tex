@@ -1,0 +1,20 @@
+\begin{tabular}{llrr}
+\toprule
+ablation & variant & val macro-F1 & Swedish official \\
+\midrule
+features & cos only & 0.559 & 0.492 \\
+features & u*d only & 0.336 & 0.361 \\
+features & u*d + |u-d| & 0.564 & 0.532 \\
+features & all (main) & 0.569 & 0.523 \\
+train on one language & en & 0.562 & 0.517 \\
+leave one language out & without en & 0.548 & 0.464 \\
+train on one language & es & 0.536 & 0.483 \\
+leave one language out & without es & 0.565 & 0.495 \\
+train on one language & it & 0.563 & 0.484 \\
+leave one language out & without it & 0.569 & 0.519 \\
+train on one language & nl & 0.549 & 0.480 \\
+leave one language out & without nl & 0.563 & 0.531 \\
+train on one language & ru & 0.561 & 0.497 \\
+leave one language out & without ru & 0.566 & 0.511 \\
+\bottomrule
+\end{tabular}

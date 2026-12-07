@@ -1,0 +1,7 @@
+method,official,ci_low,ci_high,pred_pos_share
+Floor (predict 0),0.361,0.354,0.368,0.0
+A: e5 cosine + GMM,0.486,0.463,0.506,0.484
+A: e5 cosine + Otsu,0.491,0.469,0.511,0.496
+B: e5 + LR (val threshold),0.523,0.49,0.547,0.28
+B: e5 + LR + Otsu,0.483,0.458,0.506,0.494
+Claude judge (zero-shot),0.756,0.725,0.778,0.339
